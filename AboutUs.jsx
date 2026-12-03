@@ -1,0 +1,2 @@
+import React from 'react';
+export default function AboutUs(){return <section className="about"><h2>Welcome to Paradise Nursery</h2><p>We believe every home deserves a little greenery. Paradise Nursery offers carefully selected houseplants that bring nature into your everyday life.</p><p>Explore air-purifying, aromatic and easy-care plants, with options for beginners and experienced plant lovers alike.</p><p>Our mission is to make plant care accessible and help you create a healthier, greener living space.</p></section>}
